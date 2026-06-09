@@ -1,0 +1,44 @@
+body {
+    background-image: url('imagens/imagem1.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white; 
+    font-family: Arial, sans-serif;
+    margin: 40px; 
+}
+
+header {
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    font-size: 28px;
+    margin: 0;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    font-size: 16px; 
+}
+
+h2, h3 {
+    color: white;
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+td {
+    vertical-align: top;
+    padding: 10px;
+}
